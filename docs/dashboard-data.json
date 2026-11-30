@@ -1,16 +1,16 @@
 {
-  "generated": "2026-11-29T11:43:57.540060+00:00",
+  "generated": "2026-11-30T13:11:19.907104+00:00",
   "origin": "https://www.squadstack.ai",
   "url": "https://www.squadstack.ai/",
   "field": {
     "mobile": {
       "metrics": {
         "LCP": {
-          "value": 2963.0,
+          "value": 2939.0,
           "zone": "amber"
         },
         "INP": {
-          "value": 237.0,
+          "value": 233.0,
           "zone": "amber"
         },
         "CLS": {
@@ -22,7 +22,7 @@
           "zone": "amber"
         },
         "TTFB": {
-          "value": 1307.0,
+          "value": 1322.0,
           "zone": "amber"
         }
       },
@@ -32,7 +32,7 @@
     "desktop": {
       "metrics": {
         "LCP": {
-          "value": 1793.0,
+          "value": 1740.0,
           "zone": "green"
         },
         "INP": {
@@ -44,11 +44,11 @@
           "zone": "green"
         },
         "FCP": {
-          "value": 1449.0,
+          "value": 1430.0,
           "zone": "green"
         },
         "TTFB": {
-          "value": 872.0,
+          "value": 855.0,
           "zone": "amber"
         }
       },
@@ -63,7 +63,7 @@
         {
           "metric": "Largest Contentful Paint",
           "type": "googleWebVitals",
-          "value": "1.672 s",
+          "value": "1.624 s",
           "limit": "3.000 s",
           "status": "working"
         },
@@ -84,7 +84,7 @@
         {
           "metric": "Time to First Byte",
           "type": "googleWebVitals",
-          "value": "645 ms",
+          "value": "635 ms",
           "limit": "1.000 s",
           "status": "working"
         },
@@ -126,35 +126,35 @@
         {
           "metric": "Total Transfer Size",
           "type": "transferSize",
-          "value": "968.3 KB",
+          "value": "968.1 KB",
           "limit": "2.9 MB",
           "status": "working"
         },
         {
           "metric": "HTML Transfer Size",
           "type": "transferSize",
-          "value": "78.0 KB",
+          "value": "78.1 KB",
           "limit": "127.0 KB",
           "status": "working"
         },
         {
           "metric": "CSS Transfer Size",
           "type": "transferSize",
-          "value": "27.0 KB",
+          "value": "26.7 KB",
           "limit": "107.4 KB",
           "status": "working"
         },
         {
           "metric": "JavaScript Transfer Size",
           "type": "transferSize",
-          "value": "174.6 KB",
+          "value": "174.5 KB",
           "limit": "781.3 KB",
           "status": "working"
         },
         {
           "metric": "Image Transfer Size",
           "type": "transferSize",
-          "value": "608.7 KB",
+          "value": "608.8 KB",
           "limit": "976.6 KB",
           "status": "working"
         },
@@ -168,7 +168,7 @@
         {
           "metric": "Third Party Transfer Size",
           "type": "thirdParty",
-          "value": "890.2 KB",
+          "value": "890.0 KB",
           "limit": "1.5 MB",
           "status": "working"
         }
@@ -181,7 +181,7 @@
         {
           "metric": "Largest Contentful Paint",
           "type": "googleWebVitals",
-          "value": "1.488 s",
+          "value": "1.900 s",
           "limit": "2.000 s",
           "status": "working"
         },
@@ -202,14 +202,14 @@
         {
           "metric": "Time to First Byte",
           "type": "googleWebVitals",
-          "value": "112 ms",
+          "value": "144 ms",
           "limit": "500 ms",
           "status": "working"
         },
         {
           "metric": "First Contentful Paint",
           "type": "googleWebVitals",
-          "value": "420 ms",
+          "value": "520 ms",
           "limit": "3.000 s",
           "status": "working"
         },
@@ -258,28 +258,28 @@
         {
           "metric": "CSS Transfer Size",
           "type": "transferSize",
-          "value": "26.9 KB",
+          "value": "26.7 KB",
           "limit": "107.4 KB",
           "status": "working"
         },
         {
           "metric": "JavaScript Transfer Size",
           "type": "transferSize",
-          "value": "174.6 KB",
+          "value": "174.2 KB",
           "limit": "1.0 MB",
           "status": "working"
         },
         {
           "metric": "Image Transfer Size",
           "type": "transferSize",
-          "value": "799.5 KB",
+          "value": "792.1 KB",
           "limit": "976.6 KB",
           "status": "working"
         },
         {
           "metric": "Font Transfer Size",
           "type": "transferSize",
-          "value": "20.9 KB",
+          "value": "20.4 KB",
           "limit": "97.7 KB",
           "status": "working"
         },
