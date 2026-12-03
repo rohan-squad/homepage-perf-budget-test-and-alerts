@@ -1559,33 +1559,33 @@
   },
   {
     "date": "2026-12-03",
-    "generated": "2026-12-03T01:51:57.034740+00:00",
+    "generated": "2026-12-03T04:27:09.891810+00:00",
     "field": {
       "mobile": {
-        "LCP": 2875.0,
-        "INP": 230.0,
-        "FCP": 2698.0,
+        "LCP": 2870.0,
+        "INP": 228.0,
+        "FCP": 2666.0,
         "CLS": 0.0
       },
       "desktop": {
-        "LCP": 1802.0,
+        "LCP": 1740.0,
         "INP": 72.0,
-        "FCP": 1459.0,
+        "FCP": 1447.0,
         "CLS": 0.0
       }
     },
     "lab": {
       "mobile": {
-        "LCP": "1.640 s",
-        "TTFB": "629 ms",
+        "LCP": "1.508 s",
+        "TTFB": "575 ms",
         "requests": 93,
-        "transfer": "968.4 KB"
+        "transfer": "968.6 KB"
       },
       "desktop": {
-        "TTFB": "164 ms",
+        "LCP": "1.600 s",
+        "TTFB": "193 ms",
         "requests": 116,
-        "transfer": "1.1 MB",
-        "LCP": "2.048 s"
+        "transfer": "1.1 MB"
       }
     }
   }
