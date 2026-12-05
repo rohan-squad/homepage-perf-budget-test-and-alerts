@@ -1,16 +1,16 @@
 {
-  "generated": "2026-12-04T04:04:46.165637+00:00",
+  "generated": "2026-12-05T11:41:51.677772+00:00",
   "origin": "https://www.squadstack.ai",
   "url": "https://www.squadstack.ai/",
   "field": {
     "mobile": {
       "metrics": {
         "LCP": {
-          "value": 2788.0,
+          "value": 2869.0,
           "zone": "amber"
         },
         "INP": {
-          "value": 226.0,
+          "value": 230.0,
           "zone": "amber"
         },
         "CLS": {
@@ -18,11 +18,11 @@
           "zone": "green"
         },
         "FCP": {
-          "value": 2654.0,
+          "value": 2700.0,
           "zone": "amber"
         },
         "TTFB": {
-          "value": 1300.0,
+          "value": 1301.0,
           "zone": "amber"
         }
       },
@@ -32,11 +32,11 @@
     "desktop": {
       "metrics": {
         "LCP": {
-          "value": 1681.0,
+          "value": 1655.0,
           "zone": "green"
         },
         "INP": {
-          "value": 71.0,
+          "value": 70.0,
           "zone": "green"
         },
         "CLS": {
@@ -44,11 +44,11 @@
           "zone": "green"
         },
         "FCP": {
-          "value": 1386.0,
+          "value": 1355.0,
           "zone": "green"
         },
         "TTFB": {
-          "value": 849.0,
+          "value": 837.0,
           "zone": "amber"
         }
       },
@@ -63,7 +63,7 @@
         {
           "metric": "Largest Contentful Paint",
           "type": "googleWebVitals",
-          "value": "1.772 s",
+          "value": "1.604 s",
           "limit": "3.000 s",
           "status": "working"
         },
@@ -84,14 +84,14 @@
         {
           "metric": "Time to First Byte",
           "type": "googleWebVitals",
-          "value": "728 ms",
+          "value": "615 ms",
           "limit": "1.000 s",
           "status": "working"
         },
         {
           "metric": "First Contentful Paint",
           "type": "googleWebVitals",
-          "value": "1.756 s",
+          "value": "1.572 s",
           "limit": "3.000 s",
           "status": "working"
         },
@@ -168,7 +168,7 @@
         {
           "metric": "Third Party Transfer Size",
           "type": "thirdParty",
-          "value": "890.0 KB",
+          "value": "890.1 KB",
           "limit": "1.5 MB",
           "status": "working"
         }
@@ -181,7 +181,7 @@
         {
           "metric": "Largest Contentful Paint",
           "type": "googleWebVitals",
-          "value": "1.412 s",
+          "value": "1.452 s",
           "limit": "2.000 s",
           "status": "working"
         },
@@ -202,14 +202,14 @@
         {
           "metric": "Time to First Byte",
           "type": "googleWebVitals",
-          "value": "196 ms",
+          "value": "149 ms",
           "limit": "500 ms",
           "status": "working"
         },
         {
           "metric": "First Contentful Paint",
           "type": "googleWebVitals",
-          "value": "576 ms",
+          "value": "516 ms",
           "limit": "3.000 s",
           "status": "working"
         },
@@ -265,14 +265,14 @@
         {
           "metric": "JavaScript Transfer Size",
           "type": "transferSize",
-          "value": "174.4 KB",
+          "value": "174.6 KB",
           "limit": "1.0 MB",
           "status": "working"
         },
         {
           "metric": "Image Transfer Size",
           "type": "transferSize",
-          "value": "799.5 KB",
+          "value": "799.4 KB",
           "limit": "976.6 KB",
           "status": "working"
         },
