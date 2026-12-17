@@ -2007,7 +2007,7 @@
   },
   {
     "date": "2026-12-17",
-    "generated": "2026-12-17T09:01:47.155138+00:00",
+    "generated": "2026-12-17T09:28:19.622984+00:00",
     "field": {
       "mobile": {
         "LCP": 2742.0,
@@ -2024,14 +2024,14 @@
     },
     "lab": {
       "mobile": {
-        "LCP": "1.488 s",
-        "TTFB": "557 ms",
+        "LCP": "1.652 s",
+        "TTFB": "673 ms",
         "requests": 93,
-        "transfer": "972.1 KB"
+        "transfer": "972.5 KB"
       },
       "desktop": {
-        "LCP": "1.612 s",
-        "TTFB": "162 ms",
+        "LCP": "1.604 s",
+        "TTFB": "174 ms",
         "requests": 116,
         "transfer": "1.1 MB"
       }
