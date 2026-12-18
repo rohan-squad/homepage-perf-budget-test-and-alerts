@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T09:21:45.341281+00:00",
+  "generated": "2026-12-18T12:17:56.832102+00:00",
   "origin": "https://www.squadstack.ai",
   "url": "https://www.squadstack.ai/",
   "field": {
@@ -63,7 +63,7 @@
         {
           "metric": "Largest Contentful Paint",
           "type": "googleWebVitals",
-          "value": "1.540 s",
+          "value": "1.536 s",
           "limit": "3.000 s",
           "status": "working"
         },
@@ -84,28 +84,28 @@
         {
           "metric": "Time to First Byte",
           "type": "googleWebVitals",
-          "value": "584 ms",
+          "value": "605 ms",
           "limit": "1.000 s",
           "status": "working"
         },
         {
           "metric": "First Contentful Paint",
           "type": "googleWebVitals",
-          "value": "1.484 s",
+          "value": "1.496 s",
           "limit": "3.000 s",
           "status": "working"
         },
         {
           "metric": "Total Requests",
           "type": "requests",
-          "value": 93,
+          "value": 94,
           "limit": 140,
           "status": "working"
         },
         {
           "metric": "JavaScript Requests",
           "type": "requests",
-          "value": 22,
+          "value": 23,
           "limit": 40,
           "status": "working"
         },
@@ -126,14 +126,14 @@
         {
           "metric": "Total Transfer Size",
           "type": "transferSize",
-          "value": "972.2 KB",
+          "value": "974.6 KB",
           "limit": "2.9 MB",
           "status": "working"
         },
         {
           "metric": "HTML Transfer Size",
           "type": "transferSize",
-          "value": "78.1 KB",
+          "value": "78.2 KB",
           "limit": "127.0 KB",
           "status": "working"
         },
@@ -147,7 +147,7 @@
         {
           "metric": "JavaScript Transfer Size",
           "type": "transferSize",
-          "value": "178.2 KB",
+          "value": "180.7 KB",
           "limit": "781.3 KB",
           "status": "working"
         },
@@ -168,7 +168,7 @@
         {
           "metric": "Third Party Transfer Size",
           "type": "thirdParty",
-          "value": "894.0 KB",
+          "value": "893.5 KB",
           "limit": "1.5 MB",
           "status": "working"
         }
@@ -181,7 +181,7 @@
         {
           "metric": "Largest Contentful Paint",
           "type": "googleWebVitals",
-          "value": "1.360 s",
+          "value": "1.448 s",
           "limit": "2.000 s",
           "status": "working"
         },
@@ -202,28 +202,28 @@
         {
           "metric": "Time to First Byte",
           "type": "googleWebVitals",
-          "value": "186 ms",
+          "value": "172 ms",
           "limit": "500 ms",
           "status": "working"
         },
         {
           "metric": "First Contentful Paint",
           "type": "googleWebVitals",
-          "value": "528 ms",
+          "value": "520 ms",
           "limit": "3.000 s",
           "status": "working"
         },
         {
           "metric": "Total Requests",
           "type": "requests",
-          "value": 116,
+          "value": 117,
           "limit": 140,
           "status": "working"
         },
         {
           "metric": "JavaScript Requests",
           "type": "requests",
-          "value": 22,
+          "value": 23,
           "limit": 40,
           "status": "working"
         },
@@ -244,7 +244,7 @@
         {
           "metric": "Total Transfer Size",
           "type": "transferSize",
-          "value": "1.1 MB",
+          "value": "1.2 MB",
           "limit": "2.9 MB",
           "status": "working"
         },
@@ -265,14 +265,14 @@
         {
           "metric": "JavaScript Transfer Size",
           "type": "transferSize",
-          "value": "178.8 KB",
+          "value": "182.1 KB",
           "limit": "1.0 MB",
           "status": "working"
         },
         {
           "metric": "Image Transfer Size",
           "type": "transferSize",
-          "value": "799.3 KB",
+          "value": "799.4 KB",
           "limit": "976.6 KB",
           "status": "working"
         },
