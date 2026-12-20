@@ -2103,7 +2103,7 @@
   },
   {
     "date": "2026-12-20",
-    "generated": "2026-12-20T16:28:45.480415+00:00",
+    "generated": "2026-12-20T17:28:41.680651+00:00",
     "field": {
       "mobile": {
         "LCP": 2761.0,
@@ -2120,14 +2120,14 @@
     },
     "lab": {
       "mobile": {
-        "LCP": "1.564 s",
-        "TTFB": "609 ms",
+        "LCP": "1.536 s",
+        "TTFB": "576 ms",
         "requests": 94,
-        "transfer": "974.8 KB"
+        "transfer": "974.9 KB"
       },
       "desktop": {
-        "LCP": "1.496 s",
-        "TTFB": "199 ms",
+        "LCP": "1.348 s",
+        "TTFB": "124 ms",
         "requests": 117,
         "transfer": "1.2 MB"
       }
