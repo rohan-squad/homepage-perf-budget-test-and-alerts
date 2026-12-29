@@ -2388,5 +2388,37 @@
         "transfer": "1.2 MB"
       }
     }
+  },
+  {
+    "date": "2026-12-29",
+    "generated": "2026-12-29T10:38:29.112847+00:00",
+    "field": {
+      "mobile": {
+        "LCP": 2924.0,
+        "INP": 234.0,
+        "FCP": 2636.0,
+        "CLS": 0.0
+      },
+      "desktop": {
+        "LCP": 1744.0,
+        "INP": 76.0,
+        "FCP": 1442.0,
+        "CLS": 0.01
+      }
+    },
+    "lab": {
+      "mobile": {
+        "LCP": "1.520 s",
+        "TTFB": "574 ms",
+        "requests": 94,
+        "transfer": "975.5 KB"
+      },
+      "desktop": {
+        "LCP": "1.544 s",
+        "TTFB": "176 ms",
+        "requests": 117,
+        "transfer": "1.2 MB"
+      }
+    }
   }
 ]
